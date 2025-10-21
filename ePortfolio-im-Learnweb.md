@@ -4,7 +4,11 @@ Zur Liste der erstellten und geteilten ePortfolio-Artefakte gelangen Sie über d
 ![alt](url)
 Hier finden Sie also diesen Link vor: [Link zum ePortfolio Repository](https://sso.uni-muenster.de/LearnWeb/learnweb2/local/eportfolio/index.php)
 
-Daraufhin sehen Sie Ihr ganz persönliches Repository mit folgenden Listen zur Auswahl:
+## Mein Eportfolio
+
+![Hinzufügen](http://v2202406227872275308.bestsrv.de/images/EportfolioStartseite.png)
+
+Hier sehen Sie Ihr ganz persönliches Eportfolio-Repository mit folgenden Listen zur Auswahl:
 
 * "Meine Eportfolios" - Die von Ihnen erstellten Artefakte
 * "Von mir geteilte Eportfolios"
