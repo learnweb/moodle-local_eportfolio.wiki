@@ -1,7 +1,9 @@
 Die Anwendung "ePortfolio" gibt Learnweb-Benutzer:innen die Möglichkeit, bestimmte Lehrinhalte mit anderen Usern zu teilen und ein ganz persönliches Portfolio aufzubauen, das aus geteilten, aber auch von Ihnen erstellten Lehr- und Lerndateien bestehen kann.
 
 Zur Liste der erstellten und geteilten ePortfolio-Artefakte gelangen Sie über das sogenannte User-Menü rechts oben auf jeder Learnweb-Seite:
-![alt](url)
+
+![Link Eportfolio User-Menü](http://v2202406227872275308.bestsrv.de/images/LinkEportfolio.png)
+
 Hier finden Sie also diesen Link vor: [Link zum ePortfolio Repository](https://sso.uni-muenster.de/LearnWeb/learnweb2/local/eportfolio/index.php)
 
 ## Mein Eportfolio
