@@ -20,6 +20,8 @@ Hier sehen Sie Ihr ganz persönliches Eportfolio-Repository mit folgenden Listen
 * "Mit mir geteilte Eportfolios"
 * "Eportfolio Vorlagen"
 
+Hinweis: Um Inhalte über das Eportfolio teilen zu können müssen Sie Ihren Kurs zuerst dafür freischalten (siehe unten Punkt "Meinen Kurs für das Eportfolio-Sharing freischalten").
+
 Oberhalb der Listen finden Sie das Feld "Hinzufügen". Hier gelangen Sie wahlweise zur Seite zum hochladen oder erstellen einer H5P-Datei (siehe unten).
 
 ## H5P-Datei hochladen
@@ -42,6 +44,16 @@ Wählen Sie in Ihrem Eportfolio-Repository im Auswahlfeld "Hinzufügen" die Opti
 
 Nach erfolgter Auswahl erscheint die dem gewählten Contenttype entsprechende Bearbeitungsseite und Sie können mit der Erstellung des neuen Eportfolios loslegen. Vergessen Sie am Ende nicht, auf den Button "Änderungen speichern" ganz unten auf der Seite zu klicken.
 
-Nun ist das neue Element erstellt und scheint in Ihrem Repository in der Liste "Meine Eportfolios" auf.
+Nun ist das neue Element erstellt und scheint in Ihrem Repository in der Kategorie "Meine Eportfolios" auf.
 
+## Meinen Kurs für das Eportfolio-Sharing freischalten
 
+Erst wenn Sie die hier beschriebene Freischaltung durchgeführt haben können Eportfolio-Inhalte Ihres Kurses geteilt werden.
+
+Gehen Sie hierzu in die Kurs-Einstellungen.
+
+![Kurseinstellungen](http://v2202406227872275308.bestsrv.de/images/KursEinstellungen.png)
+
+Scrollen Sie an das Ende des Formulars, öffnen Sie den Punkt "Eportfolio" und klicken Sie auf die Checkbox "Eportfolio". Vergessen Sie nicht, anschließend auf den Button "Speichern" zu klicken.
+
+![Eportfolio für Kurs freischalten](http://v2202406227872275308.bestsrv.de/images/KursfuerEportfoliosharingfreischalten.png)
