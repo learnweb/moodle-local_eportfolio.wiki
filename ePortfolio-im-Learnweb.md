@@ -6,7 +6,7 @@ Hier finden Sie also diesen Link vor: [Link zum ePortfolio Repository](https://s
 
 ## Mein Eportfolio
 
-![Hinzufügen](http://v2202406227872275308.bestsrv.de/images/EportfolioStartseite.png)
+![Mein Eportfolio](http://v2202406227872275308.bestsrv.de/images/MeinEportfolio.png)
 
 Hier sehen Sie Ihr ganz persönliches Eportfolio-Repository mit folgenden Listen zur Auswahl:
 
