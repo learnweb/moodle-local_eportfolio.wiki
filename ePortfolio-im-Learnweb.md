@@ -1,5 +1,7 @@
 Die Anwendung "ePortfolio" gibt Learnweb-Benutzer:innen die Möglichkeit, bestimmte Lehrinhalte mit anderen Usern zu teilen und ein ganz persönliches Portfolio aufzubauen, das aus geteilten, aber auch von Ihnen erstellten Lehr- und Lerndateien bestehen kann.
 
+## Link zum Eportfolio im Learnweb
+
 Zur Liste der erstellten und geteilten ePortfolio-Artefakte gelangen Sie über das sogenannte User-Menü rechts oben auf jeder Learnweb-Seite:
 
 ![Link Eportfolio User-Menü](http://v2202406227872275308.bestsrv.de/images/LinkEportfolio.png)
@@ -27,4 +29,19 @@ Wählen Sie im Auswahlfeld "Hinzufügen" die Option "H5P Datei hochladen" aus.
 
 Laden Sie ihre extern erstellte H5P-Datei von Ihrem Rechner hoch.  
 Wenn die hochgeladene Datei als Vorlage zum Erstellen von Eportfolios dienen soll, klicken Sie die Option "Datei als Vorlage hochladen" an.
+
 ![H5P-Datei Hochladen](http://v2202406227872275308.bestsrv.de/images/H5PDateiHochladen2.png)
+
+Nachdem Sie auf den Button "Datei hochladen" geklickt haben gelangen Sie auf eine Seite, auf der Sie das H5P-Element noch einmal bearbeiten können. Die Datei ist jetzt bereits Bestandteil Ihres Eportfolios.
+
+## H5P-Datei anlegen
+
+Wählen Sie in Ihrem Eportfolio-Repository im Auswahlfeld "Hinzufügen" die Option "H5P Datei anlegen" aus. Sie gelangen zu einer Auswahl des H5P-Contenttypes. Gerne können Sie hier den für das Eportfolio eigens geschaffenen Contenttype "Portfolio" zur Erstellung heranziehen, es sollte aber auch jeder andere gelistete Contenttype funktionieren.
+
+![H5P-Datei Anlegen](http://v2202406227872275308.bestsrv.de/images/H5PDateiAnlegen.png)
+
+Nach erfolgter Auswahl erscheint die dem gewählten Contenttype entsprechende Bearbeitungsseite und Sie können mit der Erstellung des neuen Eportfolios loslegen. Vergessen Sie am Ende nicht, auf den Button "Änderungen speichern" ganz unten auf der Seite zu klicken.
+
+Nun ist das neue Element erstellt und scheint in Ihrem Repository in der Liste "Meine Eportfolios" auf.
+
+
