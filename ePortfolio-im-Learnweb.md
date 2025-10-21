@@ -12,7 +12,7 @@ Daraufhin sehen Sie Ihr ganz persönliches Repository mit folgenden Listen zur A
 * "Mit mir geteilte Eportfolios"
 * "Eportfolio Vorlagen"
 
-Oberhalb der Listen finden Sie das Feld "Hinzufügen". Hier gelangen Sie wahlweise zur Seite zum Hochladen oder Erstellen einer H5P-Datei (siehe unten).
+Oberhalb der Listen finden Sie das Feld "Hinzufügen". Hier gelangen Sie wahlweise zur Seite zum hochladen oder erstellen einer H5P-Datei (siehe unten).
 
 ## H5P-Datei hochladen
 
